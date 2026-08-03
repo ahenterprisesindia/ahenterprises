@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- ===== SEO ===== -->
+<title>AH Enterprises | Corrugated Box Trading &amp; Export Company India</title>
+<meta name="description" content="AH Enterprises is a GST &amp; IEC registered corrugated box trading and export company in India, supplying custom corrugated boxes, cartons and export packaging to buyers across India and worldwide.">
+<meta name="keywords" content="corrugated box export India, corrugated box trading company, custom corrugated boxes, export packaging India, carton manufacturer India, AH Enterprises">
+<link rel="canonical" href="https://www.ahenterprisesindia.com/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="AH Enterprises | Corrugated Box Trading &amp; Export Company India">
+<meta property="og:description" content="GST &amp; IEC registered corrugated box trading and export company — sourcing, quality-checking and shipping corrugated boxes to buyers across India and abroad.">
+<meta property="og:image" content="assets/logo-full.png">
+<meta property="og:url" content="https://www.ahenterprisesindia.com/">
+<meta property="og:locale" content="en_IN">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="AH Enterprises | Corrugated Box Trading &amp; Export">
+<meta name="twitter:description" content="GST &amp; IEC registered corrugated box trading and export company, India.">
+<meta name="twitter:image" content="assets/logo-full.png">
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+
+<!-- Organization Schema -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "AH Enterprises",
+  "url": "https://www.ahenterprisesindia.com/",
+  "logo": "https://www.ahenterprisesindia.com/assets/logo-full.png",
+  "description": "GST & IEC registered corrugated box trading and export company in India, supplying custom corrugated boxes and export packaging to domestic and international buyers.",
+  "email": "info.ahenterprisesindia@gmail.com",
+  "telephone": "+91-84471-50539",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "IN"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/ah-enterprises"
+  ]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --kraft-50:#F3E9D6;
+    --kraft-200:#E4CFA3;
+    --kraft-400:#C4954F;
+    --kraft-700:#8A5E2B;
+    --ink-900:#211B14;
+    --ink-700:#3B3226;
+    --paper:#F7F2E7;
+    --tape:#C1440E;
+    --tape-dark:#94330A;
+    --navy:#1B3A52;
+    --line:rgba(33,27,20,0.14);
+    --display: 'Archivo Black', sans-serif;
+    --body: 'Space Grotesk', sans-serif;
+    --mono: 'IBM Plex Mono', monospace;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink-900);
+    font-family:var(--body);
+    -webkit-font-smoothing:antialiased;
+  }
+  ::selection{background:var(--tape);color:var(--paper);}
+
+  /* corrugated texture strip */
+  .flute-rule{
+    height:14px;
+    width:100%;
+    background-image: radial-gradient(circle at 7px 7px, var(--kraft-400) 3.4px, transparent 3.6px);
+    background-size:14px 14px;
+    opacity:0.55;
+  }
+
+  a{color:inherit;}
+  button{font-family:inherit;}
+
+  /* ---- NAV ---- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:var(--paper);
+    border-bottom:2px solid var(--ink-900);
+  }
+  .nav-wrap{
+    max-width:1180px; margin:0 auto;
+    display:flex; align-items:center; justify-content:space-between;
+    padding:16px 28px;
+  }
+  .brand{
+    display:flex; align-items:baseline; gap:10px; cursor:pointer; background:none; border:none;
+  }
+  .brand-mark{
+    font-family:var(--display); font-size:20px; letter-spacing:0.5px;
+    background:var(--ink-900); color:var(--paper);
+    padding:5px 9px; transform:rotate(-2deg);
+    box-shadow:3px 3px 0 var(--tape);
+  }
+  .brand-name{font-family:var(--mono); font-size:13px; letter-spacing:2.5px; color:var(--ink-700); text-transform:uppercase;}
+  nav{display:flex; gap:4px; flex-wrap:wrap;}
+  .nav-btn{
+    background:none; border:none; cursor:pointer;
+    font-family:var(--mono); font-size:12.5px; letter-spacing:1.4px; text-transform:uppercase;
+    color:var(--ink-700); padding:9px 12px; border-radius:2px;
+    transition:background .15s, color .15s;
+  }
+  .nav-btn:hover{background:var(--kraft-200);}
+  .nav-btn.active{background:var(--ink-900); color:var(--paper);}
+
+  main{max-width:1180px; margin:0 auto; padding:0 28px;}
+  section{display:none; padding:64px 0 40px;}
+  section.active{display:block; animation:fade .4s ease;}
+  @keyframes fade{from{opacity:0; transform:translateY(8px);} to{opacity:1; transform:translateY(0);}}
+
+  .eyebrow{
+    font-family:var(--mono); font-size:12px; letter-spacing:3px; text-transform:uppercase;
+    color:var(--tape); margin:0 0 14px;
+  }
+  h1,h2,h3{font-family:var(--display); line-height:1.05; margin:0; text-transform:uppercase;}
+  h1{font-size:clamp(38px,6vw,74px); letter-spacing:-1px;}
+  h2{font-size:clamp(26px,3.4vw,40px); letter-spacing:-0.5px;}
+  h3{font-size:18px; letter-spacing:-0.2px;}
+  p{font-size:16px; line-height:1.65; color:var(--ink-700); margin:0 0 16px;}
+  .lede{font-size:19px; max-width:640px;}
+
+  /* HERO */
+  .hero{display:grid; grid-template-columns:1.15fr 0.85fr; gap:48px; align-items:center;}
+  .hero-copy .stamp{
+    display:inline-flex; align-items:center; gap:8px;
+    font-family:var(--mono); font-size:11.5px; letter-spacing:2px; text-transform:uppercase;
+    border:1.5px solid var(--ink-900); padding:5px 10px; margin-bottom:20px; transform:rotate(-1.5deg);
+  }
+  .stamp::before{content:"●"; color:var(--tape); font-size:9px;}
+  .btn-row{display:flex; gap:14px; margin-top:28px; flex-wrap:wrap;}
+  .btn{
+    font-family:var(--mono); font-size:13px; letter-spacing:1.5px; text-transform:uppercase;
+    padding:14px 22px; cursor:pointer; border:2px solid var(--ink-900); background:none;
+    transition:transform .12s;
+  }
+  .btn-primary{background:var(--tape); color:var(--paper); border-color:var(--tape);}
+  .btn:hover{transform:translate(-2px,-2px); box-shadow:4px 4px 0 var(--ink-900);}
+  .btn-primary:hover{box-shadow:4px 4px 0 var(--tape-dark);}
+
+  /* cross-section signature diagram */
+  .board{
+    position:relative; background:var(--kraft-50); border:2px solid var(--ink-900);
+    padding:26px 22px 18px;
+  }
+  .board-label{font-family:var(--mono); font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--ink-700); margin-bottom:12px;}
+  .ply{position:relative; height:26px; margin-bottom:6px; border:1.5px solid var(--ink-900);}
+  .ply.liner{background:var(--kraft-200);}
+  .ply.flute-layer{
+    background:repeating-linear-gradient(115deg, var(--kraft-400) 0 5px, var(--kraft-50) 5px 10px);
+    height:30px;
+  }
+  .ply-tag{
+    position:absolute; right:8px; top:50%; transform:translateY(-50%);
+    font-family:var(--mono); font-size:10px; letter-spacing:1px; color:var(--ink-900); background:var(--paper); padding:0 6px;
+  }
+  .flute-key{display:flex; gap:16px; margin-top:14px; flex-wrap:wrap;}
+  .flute-key span{font-family:var(--mono); font-size:11px; color:var(--ink-700);}
+
+  /* stat strip */
+  .stats{display:grid; grid-template-columns:repeat(3,1fr); border-top:2px solid var(--ink-900); border-bottom:2px solid var(--ink-900); margin:56px 0;}
+  .stat{padding:22px 18px; border-right:1px solid var(--line);}
+  .stat:last-child{border-right:none;}
+  .stat b{display:block; font-family:var(--display); font-size:30px;}
+  .stat span{font-family:var(--mono); font-size:11.5px; letter-spacing:1px; text-transform:uppercase; color:var(--ink-700);}
+
+  .grid-3{display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:28px;}
+  .card{border:1.5px solid var(--ink-900); padding:22px; background:var(--kraft-50);}
+  .card .num{font-family:var(--mono); font-size:12px; color:var(--tape); margin-bottom:10px;}
+
+  .two-col{display:grid; grid-template-columns:1fr 1fr; gap:56px; align-items:start;}
+
+  /* products */
+  .product-list{display:grid; grid-template-columns:repeat(2,1fr); gap:18px; margin-top:24px;}
+  .product{border:1.5px solid var(--ink-900); padding:20px; position:relative; background:var(--paper);}
+  .product::before{content:""; position:absolute; left:0; top:14px; bottom:14px; width:4px; background:var(--tape);}
+  .product h3{margin-bottom:8px; padding-left:12px;}
+  .product p{padding-left:12px; margin-bottom:10px;}
+  .spec-row{display:flex; gap:10px; flex-wrap:wrap; padding-left:12px;}
+  .spec{font-family:var(--mono); font-size:10.5px; letter-spacing:0.5px; background:var(--kraft-200); padding:3px 8px; text-transform:uppercase;}
+
+  /* export process */
+  .steps{margin-top:30px;}
+  .step{display:grid; grid-template-columns:80px 1fr; gap:22px; padding:26px 0; border-top:1px solid var(--line);}
+  .step:last-child{border-bottom:1px solid var(--line);}
+  .step-num{font-family:var(--display); font-size:34px; color:var(--kraft-400);}
+  .step h3{margin-bottom:8px;}
+  .step p{margin-bottom:0; max-width:560px;}
+
+  /* about */
+  .timeline-note{border-left:3px solid var(--tape); padding-left:18px; margin:18px 0;}
+  .values{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:20px;}
+  .value{border:1.5px solid var(--ink-900); padding:18px; background:var(--kraft-50);}
+
+  /* contact */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; margin-top:24px;}
+  .field{margin-bottom:16px;}
+  label{display:block; font-family:var(--mono); font-size:11px; letter-spacing:1.5px; text-transform:uppercase; margin-bottom:6px; color:var(--ink-700);}
+  input, textarea, select{
+    width:100%; border:1.5px solid var(--ink-900); background:var(--paper);
+    padding:12px 12px; font-family:var(--body); font-size:14.5px; color:var(--ink-900);
+  }
+  textarea{resize:vertical; min-height:100px;}
+  input:focus, textarea:focus, select:focus{outline:3px solid var(--tape); outline-offset:1px;}
+  .contact-card{border:2px solid var(--ink-900); padding:26px; background:var(--ink-900); color:var(--paper);}
+  .contact-card .eyebrow{color:var(--kraft-200);}
+  .contact-card p{color:var(--kraft-50);}
+  .contact-line{font-family:var(--mono); font-size:14px; margin-bottom:10px; display:flex; gap:10px;}
+  .contact-line b{color:var(--kraft-200); min-width:78px; display:inline-block;}
+  .send-msg{display:none; margin-top:14px; font-family:var(--mono); font-size:13px; color:var(--tape); border:1.5px dashed var(--tape); padding:10px 12px;}
+  .send-msg.show{display:block;}
+
+  footer{border-top:2px solid var(--ink-900); margin-top:30px;}
+  .foot-wrap{max-width:1180px; margin:0 auto; padding:26px 28px; display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;}
+  .foot-wrap span{font-family:var(--mono); font-size:11px; letter-spacing:1px; color:var(--ink-700); text-transform:uppercase;}
+
+  @media (max-width:860px){
+    .hero{grid-template-columns:1fr;}
+    .two-col{grid-template-columns:1fr;}
+    .stats{grid-template-columns:1fr;}
+    .stat{border-right:none; border-bottom:1px solid var(--line);}
+    .grid-3{grid-template-columns:1fr;}
+    .product-list{grid-template-columns:1fr;}
+    .values{grid-template-columns:1fr;}
+    .contact-grid{grid-template-columns:1fr;}
+    .step{grid-template-columns:1fr; gap:6px;}
+  }
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    section.active{animation:none;}
+  }
+
+  /* ============ NEW: LOGO ============ */
+  .brand img{height:44px;width:auto;display:block;}
+  @media (max-width:860px){.brand img{height:36px;}}
+
+  /* ============ NEW: reveal-on-scroll ============ */
+  .reveal{opacity:0; transform:translateY(18px); transition:opacity .6s ease, transform .6s ease;}
+  .reveal.in{opacity:1; transform:translateY(0);}
+  @media (prefers-reduced-motion: reduce){.reveal{opacity:1; transform:none; transition:none;}}
+
+  /* ============ NEW: section divider ============ */
+  .sub-eyebrow{font-family:var(--mono); font-size:11.5px; letter-spacing:2px; text-transform:uppercase; color:var(--kraft-700); margin-bottom:10px;}
+  .block{padding:56px 0; border-top:1px solid var(--line);}
+
+  /* ============ NEW: illustration panels (replace stock photos) ============ */
+  .illus-grid{display:grid; grid-template-columns:repeat(5,1fr); gap:16px; margin-top:30px;}
+  .illus-card{
+    border:1.5px solid var(--ink-900); background:var(--kraft-50); padding:18px 14px 16px;
+    display:flex; flex-direction:column; align-items:center; text-align:center;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .illus-card:hover{transform:translateY(-4px); box-shadow:5px 5px 0 var(--kraft-400);}
+  .illus-card svg{width:100%; height:74px; margin-bottom:12px;}
+  .illus-card span{font-family:var(--mono); font-size:11px; letter-spacing:0.8px; text-transform:uppercase; color:var(--ink-700);}
+  @media (max-width:860px){.illus-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* ============ NEW: why-choose icon grid ============ */
+  .choose-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:28px;}
+  .choose-card{
+    border:1.5px solid var(--ink-900); background:var(--paper); padding:24px 20px;
+    display:flex; gap:14px; align-items:flex-start;
+    transition:transform .2s ease, box-shadow .2s ease, background .2s ease;
+  }
+  .choose-card:hover{transform:translateY(-3px); box-shadow:5px 5px 0 var(--tape); background:var(--kraft-50);}
+  .choose-icon{width:38px; height:38px; flex-shrink:0; color:var(--tape);}
+  .choose-icon svg{width:100%; height:100%;}
+  .choose-card h4{font-family:var(--display); font-size:15px; text-transform:uppercase; margin:0 0 6px; letter-spacing:-0.2px;}
+  .choose-card p{font-size:13.5px; margin:0; color:var(--ink-700);}
+  @media (max-width:860px){.choose-grid{grid-template-columns:1fr;}}
+
+  /* ============ NEW: global export / world map ============ */
+  .map-block{
+    background:var(--navy); color:var(--kraft-50); padding:64px 0; margin:56px 0;
+    width:100vw; position:relative; left:50%; right:50%; margin-left:-50vw; margin-right:-50vw;
+  }
+  .map-block .sub-eyebrow{color:var(--kraft-400);}
+  .map-block h2{color:var(--paper);}
+  .map-block p{color:#C8D3DC;}
+  .map-wrap{margin-top:30px; border:1.5px solid rgba(247,242,231,0.25); background:rgba(0,0,0,0.15); padding:24px;}
+  .map-wrap svg{width:100%; height:auto;}
+  .map-legend{display:flex; gap:22px; flex-wrap:wrap; margin-top:18px;}
+  .map-legend span{font-family:var(--mono); font-size:11.5px; color:#C8D3DC; display:flex; align-items:center; gap:7px;}
+  .map-legend i{width:9px; height:9px; border-radius:50%; background:var(--tape); display:inline-block;}
+
+  /* ============ NEW: manufacturing network ============ */
+  .network-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px; align-items:center; margin-top:28px;}
+  .network-diagram{border:1.5px solid var(--ink-900); background:var(--kraft-50); padding:28px;}
+  .network-diagram svg{width:100%; height:auto;}
+
+  /* ============ NEW: industries served ============ */
+  .industry-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-top:28px;}
+  .industry-card{
+    border:1.5px solid var(--ink-900); padding:20px 14px; text-align:center; background:var(--paper);
+    transition:transform .18s ease, background .18s ease;
+  }
+  .industry-card:hover{transform:translateY(-3px); background:var(--kraft-200);}
+  .industry-card svg{width:34px; height:34px; margin-bottom:10px;}
+  .industry-card span{font-family:var(--mono); font-size:11.5px; letter-spacing:0.6px; text-transform:uppercase;}
+  @media (max-width:860px){.industry-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* ============ NEW: why indian packaging ============ */
+  .why-indian-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:28px;}
+  .why-indian-card{padding:18px 4px; border-top:2px solid var(--tape);}
+  .why-indian-card b{display:block; font-family:var(--display); font-size:26px; margin-bottom:6px;}
+  .why-indian-card p{font-size:13px; margin:0; color:var(--ink-700);}
+  @media (max-width:860px){.why-indian-grid{grid-template-columns:repeat(2,1fr);}}
+
+  /* ============ NEW: testimonials ============ */
+  .testi-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:28px;}
+  .testi-card{border:1.5px solid var(--ink-900); background:var(--kraft-50); padding:24px; position:relative;}
+  .testi-card .quote-mark{font-family:var(--display); font-size:44px; color:var(--kraft-400); line-height:1; margin-bottom:4px;}
+  .testi-card p{font-size:14px; font-style:italic; color:var(--ink-700); min-height:70px;}
+  .testi-who{display:flex; align-items:center; gap:10px; margin-top:14px; padding-top:14px; border-top:1px dashed var(--line);}
+  .testi-avatar{width:36px; height:36px; border-radius:50%; background:var(--ink-900); color:var(--paper); display:flex; align-items:center; justify-content:center; font-family:var(--mono); font-size:12px; flex-shrink:0;}
+  .testi-who b{font-size:13px; display:block;}
+  .testi-who span{font-family:var(--mono); font-size:10.5px; color:var(--ink-700); text-transform:uppercase; letter-spacing:0.5px;}
+  .testi-note{font-family:var(--mono); font-size:11.5px; color:var(--ink-700); border:1.5px dashed var(--tape); padding:12px 14px; margin-top:22px;}
+  @media (max-width:860px){.testi-grid{grid-template-columns:1fr;}}
+
+  /* ============ NEW: FAQ accordion ============ */
+  .faq-list{margin-top:28px; border-top:1.5px solid var(--ink-900);}
+  .faq-item{border-bottom:1.5px solid var(--ink-900);}
+  .faq-q{
+    width:100%; text-align:left; background:none; border:none; cursor:pointer;
+    padding:18px 4px; display:flex; justify-content:space-between; align-items:center;
+    font-family:var(--body); font-weight:600; font-size:15.5px; color:var(--ink-900);
+  }
+  .faq-q .plus{font-family:var(--mono); font-size:20px; color:var(--tape); transition:transform .2s ease; flex-shrink:0; margin-left:16px;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-a p{padding:0 4px 18px; font-size:14px; max-width:640px;}
+
+  /* ============ NEW: floating WhatsApp button ============ */
+  .whatsapp-float{
+    position:fixed; bottom:24px; right:24px; z-index:80;
+    width:58px; height:58px; border-radius:50%; background:#25D366;
+    display:flex; align-items:center; justify-content:center;
+    box-shadow:0 4px 14px rgba(0,0,0,0.28); transition:transform .2s ease;
+    animation:pulse-wa 2.4s infinite;
+  }
+  .whatsapp-float:hover{transform:scale(1.08);}
+  .whatsapp-float svg{width:30px; height:30px;}
+  @keyframes pulse-wa{
+    0%{box-shadow:0 4px 14px rgba(0,0,0,0.28), 0 0 0 0 rgba(37,211,102,0.5);}
+    70%{box-shadow:0 4px 14px rgba(0,0,0,0.28), 0 0 0 14px rgba(37,211,102,0);}
+    100%{box-shadow:0 4px 14px rgba(0,0,0,0.28), 0 0 0 0 rgba(37,211,102,0);}
+  }
+  @media (prefers-reduced-motion: reduce){.whatsapp-float{animation:none;}}
+
+  /* ============ NEW: expanded footer ============ */
+  .footer-main{background:var(--ink-900); color:var(--kraft-50); padding:52px 0 24px;}
+  .footer-grid{display:grid; grid-template-columns:1.3fr 1fr 1fr 1fr; gap:36px;}
+  .footer-col h4{font-family:var(--mono); font-size:12px; letter-spacing:1.5px; text-transform:uppercase; color:var(--kraft-400); margin:0 0 16px;}
+  .footer-col p, .footer-col a{font-size:13.5px; color:#D9CFBE; display:block; margin-bottom:10px; line-height:1.6;}
+  .footer-col a:hover{color:var(--kraft-200);}
+  .footer-logo img{height:38px; margin-bottom:14px;}
+  .footer-badges{display:flex; gap:8px; flex-wrap:wrap; margin-top:14px;}
+  .footer-badge{font-family:var(--mono); font-size:10px; letter-spacing:0.6px; border:1px solid rgba(247,242,231,0.3); padding:4px 8px; text-transform:uppercase; color:var(--kraft-200);}
+  .footer-social{display:flex; gap:10px; margin-top:6px;}
+  .footer-social a{
+    width:32px; height:32px; border:1px solid rgba(247,242,231,0.3); border-radius:50%;
+    display:flex; align-items:center; justify-content:center; margin-bottom:0;
+    transition:background .18s ease, border-color .18s ease;
+  }
+  .footer-social a:hover{background:var(--tape); border-color:var(--tape);}
+  .footer-social svg{width:15px; height:15px;}
+  .footer-bottom{
+    max-width:1180px; margin:32px auto 0; padding:20px 28px 0; border-top:1px solid rgba(247,242,231,0.14);
+    display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px;
+  }
+  .footer-bottom span{font-family:var(--mono); font-size:11px; color:#9C917D; text-transform:uppercase; letter-spacing:1px;}
+  @media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr; gap:28px;}}
+  @media (max-width:560px){.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="flute-rule"></div>
+  <div class="nav-wrap">
+    <button class="brand" onclick="showSection('home')" aria-label="AH Enterprises home">
+      <img src="assets/logo-header.png" alt="AH Enterprises — Corrugated Box Trading &amp; Export" loading="eager">
+    </button>
+    <nav>
+      <button class="nav-btn active" data-target="home" onclick="showSection('home')">Home</button>
+      <button class="nav-btn" data-target="about" onclick="showSection('about')">About</button>
+      <button class="nav-btn" data-target="products" onclick="showSection('products')">Products</button>
+      <button class="nav-btn" data-target="process" onclick="showSection('process')">Export Process</button>
+      <button class="nav-btn" data-target="contact" onclick="showSection('contact')">Contact</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <!-- HOME -->
+  <section id="home" class="active">
+    <div class="hero">
+      <div class="hero-copy">
+        <h1>Corrugated boxes, sourced right, shipped right.</h1>
+        <p class="lede">AH Enterprises connects corrugated board manufacturers across India with buyers at home and abroad — handling sourcing, quality checks, documentation and shipping end to end.</p>
+        <div class="btn-row">
+          <button class="btn btn-primary" onclick="showSection('products')">View Product Range</button>
+          <button class="btn" onclick="showSection('contact')">Request a Quote</button>
+        </div>
+      </div>
+      <div class="board">
+        <div class="board-label">Anatomy of a Corrugated Board</div>
+        <div class="ply liner"><span class="ply-tag">Top Liner</span></div>
+        <div class="ply flute-layer"><span class="ply-tag">Fluting Medium</span></div>
+        <div class="ply liner"><span class="ply-tag">Bottom Liner</span></div>
+        <div class="flute-key">
+          <span>B-FLUTE — retail cartons</span>
+          <span>C-FLUTE — general shipping</span>
+          <span>E-FLUTE — printed/export boxes</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b>2</b><span>Business Verticals — Domestic &amp; Export</span></div>
+      <div class="stat"><b>B / C / E</b><span>Flute Types Sourced</span></div>
+      <div class="stat"><b>FOB / CIF</b><span>Export Terms Supported</span></div>
+    </div>
+
+    <div class="two-col">
+      <div>
+        <p class="eyebrow">Why Buyers Work With Us</p>
+        <h2>We trade. Manufacturers make. You get the right box, on time.</h2>
+      </div>
+      <div class="grid-3" style="grid-template-columns:1fr; margin-top:0;">
+        <div class="card"><div class="num">01</div><h3>Vetted Manufacturer Network</h3><p>Boxes sourced from established corrugated board plants — not made in-house — so you get manufacturer pricing with a single point of contact.</p></div>
+        <div class="card"><div class="num">02</div><h3>Quality Before Dispatch</h3><p>Every order is checked against agreed specs — GSM, flute, burst strength, print — before it leaves for you.</p></div>
+        <div class="card"><div class="num">03</div><h3>Domestic + Export, One Desk</h3><p>Same team handles local dispatch and international shipping documentation, so requirements don't fall through the cracks.</p></div>
+      </div>
+    </div>
+
+    <!-- ILLUSTRATED CAPABILITY STRIP -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">Across The Supply Chain</p>
+      <h2 style="font-size:clamp(22px,2.6vw,30px);">From board to buyer.</h2>
+      <div class="illus-grid">
+        <div class="illus-card">
+          <svg viewBox="0 0 100 74" fill="none"><rect x="18" y="10" width="26" height="26" stroke="#211B14" stroke-width="2"/><rect x="40" y="20" width="26" height="26" stroke="#211B14" stroke-width="2"/><rect x="30" y="34" width="26" height="26" stroke="#C1440E" stroke-width="2"/></svg>
+          <span>Corrugated Boxes</span>
+        </div>
+        <div class="illus-card">
+          <svg viewBox="0 0 100 74" fill="none"><rect x="10" y="34" width="80" height="6" fill="#C4954F"/><circle cx="24" cy="46" r="7" stroke="#211B14" stroke-width="2"/><circle cx="76" cy="46" r="7" stroke="#211B14" stroke-width="2"/><rect x="30" y="16" width="40" height="18" stroke="#211B14" stroke-width="2"/><path d="M30 16 L38 8 H62 L70 16" stroke="#C1440E" stroke-width="2"/></svg>
+          <span>Manufacturing Line</span>
+        </div>
+        <div class="illus-card">
+          <svg viewBox="0 0 100 74" fill="none"><path d="M14 62V26L50 10L86 26V62H14Z" stroke="#211B14" stroke-width="2"/><line x1="14" y1="40" x2="86" y2="40" stroke="#C4954F" stroke-width="1.6"/><rect x="24" y="46" width="12" height="12" stroke="#C1440E" stroke-width="1.6"/><rect x="44" y="46" width="12" height="12" stroke="#C1440E" stroke-width="1.6"/><rect x="64" y="46" width="12" height="12" stroke="#C1440E" stroke-width="1.6"/></svg>
+          <span>Warehousing</span>
+        </div>
+        <div class="illus-card">
+          <svg viewBox="0 0 100 74" fill="none"><rect x="8" y="24" width="56" height="30" stroke="#211B14" stroke-width="2"/><path d="M64 34h14l10 10v10H64Z" stroke="#211B14" stroke-width="2"/><circle cx="26" cy="58" r="6" stroke="#C1440E" stroke-width="2"/><circle cx="72" cy="58" r="6" stroke="#C1440E" stroke-width="2"/><line x1="8" y1="34" x2="64" y2="34" stroke="#C4954F" stroke-width="1.6"/></svg>
+          <span>Container Loading</span>
+        </div>
+        <div class="illus-card">
+          <svg viewBox="0 0 100 74" fill="none"><circle cx="50" cy="37" r="28" stroke="#211B14" stroke-width="2"/><path d="M22 37h56M50 9c8 8 8 48 0 56M50 9c-8 8-8 48 0 56" stroke="#C4954F" stroke-width="1.4"/><circle cx="50" cy="37" r="4" fill="#C1440E"/></svg>
+          <span>Export Packaging</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- WHY CHOOSE AH ENTERPRISES -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">Why Choose Us</p>
+      <h2>Why Choose AH Enterprises</h2>
+      <div class="choose-grid">
+        <div class="choose-card">
+          <div class="choose-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16v10a8 8 0 01-8 8 8 8 0 01-8-8V4Z"/><path d="M9 11.5l2 2 4-4.5"/></svg></div>
+          <div><h4>GST Registered</h4><p>Fully compliant, registered business entity for transparent domestic trade.</p></div>
+        </div>
+        <div class="choose-card">
+          <div class="choose-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.6 2.6 2.6 15.4 0 18M12 3c-2.6 2.6-2.6 15.4 0 18"/></svg></div>
+          <div><h4>IEC Registered</h4><p>Licensed for cross-border trade, enabling smooth international shipments.</p></div>
+        </div>
+        <div class="choose-card">
+          <div class="choose-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
+          <div><h4>PAN India Supply</h4><p>Manufacturer network and dispatch coverage across Indian states.</p></div>
+        </div>
+        <div class="choose-card">
+          <div class="choose-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12h4l2-5 4 10 2-5h6"/></svg></div>
+          <div><h4>Export Ready</h4><p>Documentation, packing lists and shipping terms handled per order.</p></div>
+        </div>
+        <div class="choose-card">
+          <div class="choose-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20l7-16 2 5 7 11H4Z"/><path d="M9 20l3-7"/></svg></div>
+          <div><h4>Custom Size Manufacturing</h4><p>Boxes sourced to your exact dimensions, flute, ply and print spec.</p></div>
+        </div>
+        <div class="choose-card">
+          <div class="choose-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="9"/></svg></div>
+          <div><h4>Quality Inspection Before Dispatch</h4><p>Every batch checked against agreed specs before it leaves the facility.</p></div>
+        </div>
+      </div>
+    </div>
+
+  <!-- GLOBAL EXPORT (full-bleed band inside the home section) -->
+  <div class="map-block reveal">
+    <div style="max-width:1180px; margin:0 auto; padding:0 28px;">
+      <p class="sub-eyebrow">Global Reach</p>
+      <h2>Export capability, beyond India.</h2>
+      <p class="lede" style="max-width:600px;">AH Enterprises coordinates export shipments to buyers across multiple regions, working on Ex-Works, FOB and CIF terms depending on the destination and order size.</p>
+      <div class="map-wrap">
+        <svg viewBox="0 0 800 340" fill="none">
+          <!-- stylised abstract world regions -->
+          <g opacity="0.5" fill="#33566D">
+            <ellipse cx="150" cy="150" rx="95" ry="60"/>
+            <ellipse cx="330" cy="120" rx="55" ry="45"/>
+            <ellipse cx="360" cy="220" rx="70" ry="70"/>
+            <ellipse cx="470" cy="140" rx="70" ry="55"/>
+            <ellipse cx="600" cy="150" rx="90" ry="70"/>
+            <ellipse cx="700" cy="230" rx="55" ry="40"/>
+          </g>
+          <!-- hub: India -->
+          <circle cx="470" cy="150" r="7" fill="#C1440E"/>
+          <text x="470" y="132" text-anchor="middle" font-family="IBM Plex Mono" font-size="11" fill="#F7F2E7">INDIA (HUB)</text>
+          <!-- destinations -->
+          <circle cx="330" cy="120" r="5" fill="#E4CFA3"/>
+          <text x="330" y="105" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#C8D3DC">MIDDLE EAST</text>
+          <circle cx="360" cy="230" r="5" fill="#E4CFA3"/>
+          <text x="360" y="260" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#C8D3DC">AFRICA</text>
+          <circle cx="600" cy="160" r="5" fill="#E4CFA3"/>
+          <text x="600" y="145" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#C8D3DC">SOUTH-EAST ASIA</text>
+          <circle cx="150" cy="150" r="5" fill="#E4CFA3"/>
+          <text x="150" y="135" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#C8D3DC">EUROPE</text>
+          <circle cx="700" cy="230" r="5" fill="#E4CFA3"/>
+          <text x="700" y="260" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#C8D3DC">OCEANIA</text>
+          <!-- connecting dashed lines from hub -->
+          <g stroke="#C1440E" stroke-width="1.2" stroke-dasharray="3 4" opacity="0.8">
+            <line x1="470" y1="150" x2="330" y2="120"/>
+            <line x1="470" y1="150" x2="360" y2="230"/>
+            <line x1="470" y1="150" x2="600" y2="160"/>
+            <line x1="470" y1="150" x2="150" y2="150"/>
+            <line x1="470" y1="150" x2="700" y2="230"/>
+          </g>
+        </svg>
+        <div class="map-legend">
+          <span><i></i>Export hub — India</span>
+          <span><i style="background:#E4CFA3;"></i>Active export regions</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+    <!-- MANUFACTURING NETWORK -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">Our Network</p>
+      <h2>A verified manufacturing network, not a single factory.</h2>
+      <div class="network-grid">
+        <div>
+          <p>AH Enterprises works with a network of verified corrugated box manufacturers located across India's key packaging hubs. This means your order is matched to the right plant for the job — by flute type, ply, print capability and volume — rather than being limited to one facility's capacity.</p>
+          <p>Each manufacturing partner is assessed on board quality, machinery, and consistency before being added to the network, and every order is checked against your agreed specification before dispatch.</p>
+        </div>
+        <div class="network-diagram">
+          <svg viewBox="0 0 320 220" fill="none">
+            <rect x="130" y="90" width="60" height="40" stroke="#211B14" stroke-width="2" fill="#F7F2E7"/>
+            <text x="160" y="114" text-anchor="middle" font-family="IBM Plex Mono" font-size="10" fill="#211B14">AH</text>
+            <g stroke="#C4954F" stroke-width="1.4" stroke-dasharray="3 3">
+              <line x1="160" y1="90" x2="50" y2="30"/>
+              <line x1="160" y1="90" x2="270" y2="30"/>
+              <line x1="160" y1="90" x2="40" y2="150"/>
+              <line x1="160" y1="90" x2="280" y2="150"/>
+              <line x1="160" y1="130" x2="160" y2="195"/>
+            </g>
+            <g fill="#F3E9D6" stroke="#211B14" stroke-width="1.6">
+              <rect x="24" y="10" width="52" height="30"/>
+              <rect x="244" y="10" width="52" height="30"/>
+              <rect x="14" y="132" width="52" height="30"/>
+              <rect x="254" y="132" width="52" height="30"/>
+              <rect x="134" y="196" width="52" height="20"/>
+            </g>
+            <g font-family="IBM Plex Mono" font-size="8.5" fill="#3B3226" text-anchor="middle">
+              <text x="50" y="28">PLANT 01</text>
+              <text x="270" y="28">PLANT 02</text>
+              <text x="40" y="150">PLANT 03</text>
+              <text x="280" y="150">PLANT 04</text>
+              <text x="160" y="209">BUYER</text>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <!-- INDUSTRIES WE SERVE -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">Industries We Serve</p>
+      <h2>Packaging for every supply chain.</h2>
+      <div class="industry-grid">
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><circle cx="9" cy="20" r="1.4"/><circle cx="17" cy="20" r="1.4"/><path d="M2 3h2l2.4 12.4a2 2 0 002 1.6h8.4a2 2 0 002-1.6L21 7H6"/></svg><span>E-commerce</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><path d="M5 8V4h14v4"/><path d="M4 8h16l-1.5 12h-13z"/><path d="M9 12h6"/></svg><span>FMCG</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><path d="M7 3v6l-3 5v7h16v-7l-3-5V3"/><path d="M7 3h10"/></svg><span>Food &amp; Beverage</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M10 7h4M10 11h4"/></svg><span>Pharmaceutical</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><path d="M8 3l4 3 4-3 2 4-3 2v11H9V9L6 7z"/></svg><span>Textile</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><rect x="4" y="4" width="16" height="12" rx="1"/><path d="M9 20h6M12 16v4"/></svg><span>Electronics</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><circle cx="7" cy="17" r="2.2"/><circle cx="17" cy="17" r="2.2"/><path d="M3 17V9l3-5h7l4 5h2v8"/></svg><span>Automotive</span></div>
+        <div class="industry-card"><svg viewBox="0 0 24 24" fill="none" stroke="#211B14" stroke-width="1.8"><path d="M3 21l3-9 5-7 5 7 3 9"/><path d="M11 5v16"/></svg><span>+ More</span></div>
+      </div>
+    </div>
+
+    <!-- WHY INDIAN CORRUGATED PACKAGING -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">Sourcing Advantage</p>
+      <h2>Why Indian corrugated packaging?</h2>
+      <p class="lede">India's packaging industry combines scale, cost-efficiency and growing quality standards — making it a strong sourcing base for both domestic and export buyers.</p>
+      <div class="why-indian-grid">
+        <div class="why-indian-card"><b>3rd</b><p>Largest corrugated box producing base globally by volume.</p></div>
+        <div class="why-indian-card"><b>Cost</b><p>Competitive raw material and labour costs versus other sourcing hubs.</p></div>
+        <div class="why-indian-card"><b>Scale</b><p>Wide manufacturer base across flute types, ply and print capability.</p></div>
+        <div class="why-indian-card"><b>Growth</b><p>Rising demand from e-commerce driving continuous quality upgrades.</p></div>
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">What Buyers Say</p>
+      <h2>Customer Testimonials</h2>
+      <div class="testi-grid">
+        <div class="testi-card">
+          <div class="quote-mark">&ldquo;</div>
+          <p>Add a short quote from a buyer here once you have client feedback — keep it specific to what they valued (lead time, quality, communication).</p>
+          <div class="testi-who"><div class="testi-avatar">—</div><div><b>Client Name</b><span>Company, City</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-mark">&ldquo;</div>
+          <p>Add a short quote from a buyer here once you have client feedback — keep it specific to what they valued (lead time, quality, communication).</p>
+          <div class="testi-who"><div class="testi-avatar">—</div><div><b>Client Name</b><span>Company, City</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="quote-mark">&ldquo;</div>
+          <p>Add a short quote from a buyer here once you have client feedback — keep it specific to what they valued (lead time, quality, communication).</p>
+          <div class="testi-who"><div class="testi-avatar">—</div><div><b>Client Name</b><span>Company, City</span></div></div>
+        </div>
+      </div>
+      <div class="testi-note">These are placeholder cards, not real reviews — replace with actual buyer quotes once you have them. Publishing invented testimonials on a live site is not recommended.</div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="block reveal">
+      <p class="sub-eyebrow">FAQ</p>
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">What is the minimum order quantity (MOQ)?<span class="plus">+</span></button>
+          <div class="faq-a"><p>MOQ depends on box type, size and flute — standard cartons typically have lower MOQs than custom die-cut or printed boxes. Share your requirement and we'll confirm the exact MOQ with your quotation.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Can you manufacture boxes to custom sizes?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes. Share your product dimensions or existing box specification and we'll source a custom size, flute and ply combination matched to your use case.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">Do you handle export documentation?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Yes. Commercial invoice, packing list, and export paperwork linked to our GST/IEC registration are prepared as part of every export order.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">What are your shipping terms for export orders?<span class="plus">+</span></button>
+          <div class="faq-a"><p>We support Ex-Works, FOB and CIF terms depending on destination and order size — this is confirmed at the quotation stage.</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" onclick="toggleFaq(this)">How long does production and delivery take?<span class="plus">+</span></button>
+          <div class="faq-a"><p>Lead time depends on order size, customization and destination. Standard domestic orders and export shipments are both quoted with an expected timeline upfront.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <p class="eyebrow">About AH Enterprises</p>
+    <h2>A trading house built for corrugated packaging.</h2>
+    <div class="two-col" style="margin-top:32px;">
+      <div>
+        <p>AH Enterprises is a registered trading company focused on corrugated boxes and cartons. We don't run a manufacturing plant — instead, we work with a network of board manufacturers to source the right box for each order, then manage quality checks, paperwork and logistics for the buyer.</p>
+        <p>The company is registered with GST and holds the documentation required for export trade, and is building out its buyer base across domestic and international markets.</p>
+        <div class="timeline-note">
+          <p style="margin-bottom:0;"><b>Our position:</b> between the manufacturer's floor and your warehouse — we take on the sourcing, checking and shipping so buyers deal with one desk, not several factories.</p>
+        </div>
+      </div>
+      <div class="values">
+        <div class="value"><h3>Sourcing-first</h3><p>We match your spec to the right manufacturer rather than pushing a fixed catalogue.</p></div>
+        <div class="value"><h3>Documentation-ready</h3><p>Invoicing, packing lists and export paperwork handled as part of the order, not an afterthought.</p></div>
+        <div class="value"><h3>Two markets, one team</h3><p>Domestic dispatch and international export run through the same process.</p></div>
+        <div class="value"><h3>Straight communication</h3><p>One point of contact from enquiry to delivery — no chasing multiple vendors.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section id="products">
+    <p class="eyebrow">Product Range</p>
+    <h2>Corrugated boxes &amp; cartons, sourced to spec.</h2>
+    <p class="lede">Every category below is sourced against the buyer's own specification — size, flute, ply, GSM and print. Figures shown are typical ranges; exact specs are confirmed at quotation.</p>
+
+    <div class="product-list">
+      <div class="product">
+        <h3>Regular Slotted Cartons (RSC)</h3>
+        <p>The standard shipping carton — flat-packed, fast to assemble, used across general cargo and e-commerce dispatch.</p>
+        <div class="spec-row"><span class="spec">3-Ply</span><span class="spec">5-Ply</span><span class="spec">Custom Size</span></div>
+      </div>
+      <div class="product">
+        <h3>Heavy-Duty Export Cartons</h3>
+        <p>Higher burst-strength boards built for long-haul export shipments and stacking loads in containers.</p>
+        <div class="spec-row"><span class="spec">5-Ply</span><span class="spec">7-Ply</span><span class="spec">High GSM</span></div>
+      </div>
+      <div class="product">
+        <h3>Die-Cut &amp; Special Boxes</h3>
+        <p>Custom die-cut shapes for products that don't fit a standard slotted box — display trays, inserts, partitions.</p>
+        <div class="spec-row"><span class="spec">Custom Die</span><span class="spec">B-Flute</span><span class="spec">E-Flute</span></div>
+      </div>
+      <div class="product">
+        <h3>Printed &amp; Branded Cartons</h3>
+        <p>Flexo or offset printed cartons carrying your brand — for retail-facing or export-labelled packaging.</p>
+        <div class="spec-row"><span class="spec">1–4 Colour</span><span class="spec">E-Flute</span><span class="spec">Custom Print</span></div>
+      </div>
+      <div class="product">
+        <h3>Pallet &amp; Bulk Boxes</h3>
+        <p>Large-format corrugated boxes and pallet boxes for bulk goods and industrial packing.</p>
+        <div class="spec-row"><span class="spec">7-Ply</span><span class="spec">Reinforced</span><span class="spec">Bulk MOQ</span></div>
+      </div>
+      <div class="product">
+        <h3>Custom Requirement</h3>
+        <p>Have a spec that doesn't fit the categories above? Send the size, quantity and use-case — we'll source a quote.</p>
+        <div class="spec-row"><span class="spec">Any Flute</span><span class="spec">Any Size</span><span class="spec">Ask Us</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPORT PROCESS -->
+  <section id="process">
+    <p class="eyebrow">How An Order Moves</p>
+    <h2>Enquiry to delivery, in six steps.</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div><h3>Enquiry &amp; Requirement</h3><p>Share box size, flute/ply, quantity, destination and any print requirement. We confirm the spec before sourcing begins.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div><h3>Sourcing &amp; Quotation</h3><p>The requirement is matched against our manufacturer network and a quotation is shared with lead time and terms.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div><h3>Sampling &amp; Quality Check</h3><p>Samples are shared for approval where needed, and the production run is checked against the agreed specification before dispatch.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <div><h3>Documentation</h3><p>Commercial invoice, packing list and export paperwork (GST/IEC-linked, Certificate of Origin where applicable) are prepared alongside the order.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">05</div>
+        <div><h3>Shipping</h3><p>Domestic dispatch or export shipping is arranged on the agreed terms (Ex-Works, FOB or CIF), including container loading for export orders.</p></div>
+      </div>
+      <div class="step">
+        <div class="step-num">06</div>
+        <div><h3>Delivery &amp; Support</h3><p>Order status is shared through to delivery, with the same desk handling any post-delivery queries.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <p class="eyebrow">Get In Touch</p>
+    <h2>Tell us what you need to ship.</h2>
+    <div class="contact-grid">
+      <div>
+        <form id="enquiryForm" onsubmit="handleSubmit(event)">
+          <input type="hidden" name="_subject" value="New Enquiry — AH Enterprises Website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_captcha" value="false">
+          <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+          <div class="field"><label for="name">Full Name</label><input id="name" name="Name" type="text" required></div>
+          <div class="field"><label for="company">Company</label><input id="company" name="Company" type="text"></div>
+          <div class="field"><label for="phone">Contact Number</label><input id="phone" name="Contact Number" type="tel" placeholder="+91" required></div>
+          <div class="field"><label for="country">Country</label><input id="country" name="Country" type="text" placeholder="India / International"></div>
+          <div class="field"><label for="req">Requirement</label><textarea id="req" name="Requirement" placeholder="Box size, flute, quantity, destination port..." required></textarea></div>
+          <button class="btn btn-primary" type="submit" id="submitBtn">Send Enquiry</button>
+          <div class="send-msg" id="sendMsg"></div>
+        </form>
+      </div>
+      <div class="contact-card">
+        <p class="eyebrow">Company Details</p>
+        <p>Reach AH Enterprises directly for quotations, sample requests or export documentation queries.</p>
+        <div class="contact-line"><b>Email</b> <a href="mailto:info.ahenterprisesindia@gmail.com">info.ahenterprisesindia@gmail.com</a></div>
+        <div class="contact-line"><b>Phone</b> <a href="tel:+918447150539">+91 84471 50539</a></div>
+        <div class="contact-line"><b>Based in</b> India</div>
+        <div class="contact-line"><b>GST/IEC</b> Registered</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- FLOATING WHATSAPP BUTTON -->
+<a class="whatsapp-float" href="https://wa.me/918447150539?text=Hi%2C%20I%27d%20like%20a%20quote%20for%20corrugated%20boxes." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="#fff"><path d="M16.01 3C9.38 3 4 8.38 4 15.01c0 2.34.63 4.53 1.73 6.42L4 29l7.76-1.68a11.96 11.96 0 004.25.78h.01c6.63 0 12.01-5.38 12.01-12.01C28.03 8.38 22.65 3 16.01 3zm0 21.8h-.01c-1.34 0-2.65-.34-3.79-.98l-.27-.16-4.6 1 1.02-4.48-.18-.28a9.75 9.75 0 01-1.5-5.19c0-5.4 4.4-9.8 9.8-9.8 2.62 0 5.08 1.02 6.93 2.87a9.72 9.72 0 012.87 6.93c0 5.4-4.4 9.8-9.8 9.8-.01 0-.01 0 0 0zm5.37-7.34c-.29-.15-1.73-.86-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.15-.17.19-.34.22-.63.07-.29-.15-1.23-.45-2.34-1.44-.87-.77-1.45-1.72-1.62-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.19-.29.29-.49.1-.19.05-.36-.02-.51-.07-.15-.66-1.6-.91-2.19-.24-.58-.48-.5-.66-.5-.17-.01-.36-.01-.56-.01-.19 0-.51.07-.78.36-.27.29-1.02 1-1.02 2.44s1.05 2.83 1.19 3.03c.15.19 2.06 3.15 5 4.41.7.3 1.24.48 1.67.62.7.22 1.34.19 1.84.12.56-.08 1.73-.71 1.98-1.39.24-.68.24-1.27.17-1.39-.07-.12-.26-.19-.55-.34z"/></svg>
+</a>
+
+<footer class="footer-main">
+  <div class="wrap" style="max-width:1180px; margin:0 auto; padding:0 28px;">
+    <div class="footer-grid">
+      <div class="footer-col footer-logo">
+        <img src="assets/logo-header.png" alt="AH Enterprises">
+        <p>Corrugated box trading and export — sourcing, quality-checking and shipping boxes to buyers across India and abroad.</p>
+        <div class="footer-badges">
+          <span class="footer-badge">GST Registered</span>
+          <span class="footer-badge">IEC Registered</span>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <a href="javascript:void(0)" onclick="showSection('about')">About Us</a>
+        <a href="javascript:void(0)" onclick="showSection('products')">Product Range</a>
+        <a href="javascript:void(0)" onclick="showSection('process')">Export Process</a>
+        <a href="javascript:void(0)" onclick="showSection('contact')">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Registration</h4>
+        <p>GSTIN: 07FWOPP2530K1Z2</p>
+        <p>IEC: Registered</p>
+        <p style="opacity:0.75;">Office Address — <em>add your full address here</em></p>
+        <a href="#" target="_blank" rel="noopener">View on Google Maps →</a>
+      </div>
+      <div class="footer-col">
+        <h4>Get In Touch</h4>
+        <a href="mailto:info.ahenterprisesindia@gmail.com">info.ahenterprisesindia@gmail.com</a>
+        <a href="tel:+918447150539">+91 84471 50539</a>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/company/ah-enterprises" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="#F7F2E7"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.55 4.78 5.86V21h-4v-5.6c0-1.34-.03-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z"/></svg>
+          </a>
+          <a href="https://wa.me/918447150539" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="#F7F2E7"><path d="M12 2a10 10 0 00-8.5 15.3L2 22l4.9-1.4A10 10 0 1012 2zm0 18a8 8 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1112 20zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1-.2.2-.6.8-.7 1-.1.1-.3.1-.5 0-.2-.1-1-.4-1.9-1.2-.7-.6-1.2-1.4-1.3-1.6-.1-.2 0-.4.1-.5.1-.1.2-.3.4-.4.1-.1.2-.2.2-.4.1-.1 0-.3 0-.4-.1-.1-.5-1.3-.7-1.7-.2-.4-.4-.4-.5-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.2 1.6 2.4 3.9 3.4.5.2 1 .4 1.3.5.5.2 1 .1 1.4.1.4-.1 1.4-.6 1.6-1.1.2-.5.2-1 .1-1.1z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 AH Enterprises — Corrugated Box Trading &amp; Export</span>
+      <span>GST &amp; IEC Registered · Made in India</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  function showSection(id){
+    document.querySelectorAll('section').forEach(s => s.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    document.querySelectorAll('.nav-btn').forEach(b => b.classList.toggle('active', b.dataset.target === id));
+    window.scrollTo({top:0, behavior:'smooth'});
+  }
+
+  // Enquiry form -> sends directly via FormSubmit (no page reload, no mail client popup)
+  function handleSubmit(e){
+    e.preventDefault();
+    const form = document.getElementById('enquiryForm');
+    const btn = document.getElementById('submitBtn');
+    const msg = document.getElementById('sendMsg');
+    const data = new FormData(form);
+    btn.disabled = true;
+    btn.textContent = 'Sending...';
+    fetch('https://formsubmit.co/ajax/info.ahenterprisesindia@gmail.com', {
+      method: 'POST',
+      headers: {'Accept':'application/json'},
+      body: data
+    })
+    .then(res => res.json())
+    .then(() => {
+      msg.textContent = 'Enquiry sent — we will get back to you shortly.';
+      msg.classList.add('show');
+      form.reset();
+      btn.textContent = 'Send Enquiry';
+      btn.disabled = false;
+    })
+    .catch(() => {
+      // fallback to mail client if the request fails (e.g. offline)
+      const body = `Name: ${data.get('Name')}\nCompany: ${data.get('Company')}\nContact Number: ${data.get('Contact Number')}\nCountry: ${data.get('Country')}\n\nRequirement:\n${data.get('Requirement')}`;
+      window.location.href = `mailto:info.ahenterprisesindia@gmail.com?subject=${encodeURIComponent('Enquiry from AH Enterprises website')}&body=${encodeURIComponent(body)}`;
+      msg.textContent = 'Could not send directly — opening your email app instead.';
+      msg.classList.add('show');
+      btn.textContent = 'Send Enquiry';
+      btn.disabled = false;
+    });
+  }
+
+  // Reveal-on-scroll
+  const revealEls = document.querySelectorAll('.reveal');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if(entry.isIntersecting){ entry.target.classList.add('in'); io.unobserve(entry.target); }
+    });
+  }, {threshold:0.12});
+  revealEls.forEach(el => io.observe(el));
+
+  // FAQ accordion
+  function toggleFaq(btn){
+    const item = btn.closest('.faq-item');
+    const answer = item.querySelector('.faq-a');
+    const isOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => {
+      el.classList.remove('open');
+      el.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      answer.style.maxHeight = answer.scrollHeight + 'px';
+    }
+  }
+</script>
+
+</body>
+</html>
