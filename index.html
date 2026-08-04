@@ -788,6 +788,7 @@
           <div class="field"><label for="name">Full Name</label><input id="name" name="Name" type="text" required></div>
           <div class="field"><label for="company">Company</label><input id="company" name="Company" type="text"></div>
           <div class="field"><label for="phone">Contact Number</label><input id="phone" name="Contact Number" type="tel" placeholder="+91" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="Email" type="email" placeholder="you@company.com"></div>
           <div class="field"><label for="country">Country</label><input id="country" name="Country" type="text" placeholder="India / International"></div>
           <div class="field"><label for="req">Requirement</label><textarea id="req" name="Requirement" placeholder="Box size, flute, quantity, destination port..." required></textarea></div>
           <button class="btn btn-primary" type="submit" id="submitBtn">Send Enquiry</button>
@@ -799,7 +800,7 @@
         <p>Reach AH Enterprises directly for quotations, sample requests or export documentation queries.</p>
         <div class="contact-line"><b>Email</b> <a href="mailto:info.ahenterprisesindia@gmail.com">info.ahenterprisesindia@gmail.com</a></div>
         <div class="contact-line"><b>Phone</b> <a href="tel:+918447150539">+91 84471 50539</a></div>
-        <div class="contact-line"><b>Based in</b> India</div>
+        <div class="contact-line"><b>Based in</b> Mohan Garden, New Delhi-110059</div>
         <div class="contact-line"><b>GST/IEC</b> Registered</div>
       </div>
     </div>
@@ -834,8 +835,8 @@
         <h4>Registration</h4>
         <p>GSTIN: 07FWOPP2530K1Z2</p>
         <p>IEC: Registered</p>
-        <p style="opacity:0.75;">Office Address — <em>add your full address here</em></p>
-        <a href="#" target="_blank" rel="noopener">View on Google Maps →</a>
+        <p style="opacity:0.75;">Office Address — Mohan Garden, New Delhi-110059</p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Mohan+Garden%2C+New+Delhi+110059" target="_blank" rel="noopener">View on Google Maps →</a>
       </div>
       <div class="footer-col">
         <h4>Get In Touch</h4>
@@ -890,7 +891,7 @@
     })
     .catch(() => {
       // fallback to mail client if the request fails (e.g. offline)
-      const body = `Name: ${data.get('Name')}\nCompany: ${data.get('Company')}\nContact Number: ${data.get('Contact Number')}\nCountry: ${data.get('Country')}\n\nRequirement:\n${data.get('Requirement')}`;
+      const body = `Name: ${data.get('Name')}\nCompany: ${data.get('Company')}\nContact Number: ${data.get('Contact Number')}\nEmail: ${data.get('Email')}\nCountry: ${data.get('Country')}\n\nRequirement:\n${data.get('Requirement')}`;
       window.location.href = `mailto:info.ahenterprisesindia@gmail.com?subject=${encodeURIComponent('Enquiry from AH Enterprises website')}&body=${encodeURIComponent(body)}`;
       msg.textContent = 'Could not send directly — opening your email app instead.';
       msg.classList.add('show');
